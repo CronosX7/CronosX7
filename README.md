@@ -5,7 +5,8 @@
   <!-- Banner de Trayectoria Profesional -->
   <img src="https://github.com/CronosX7/CronosX7/blob/main/Tecnolog%C3%ADa,%20Aviaci%C3%B3n%20y%20Seguridad%20Integradas.png?raw=true" alt="Banner de Trayectoria Profesional" width="100%">
 
-  <h3>Ingeniero Informático en formación | Analista de Datos | Técnico en Mantenimiento Aeronáutico (TMA) & Coordinador de Operaciones</h3>
+  <h3>Profesional en Ingeniería Informática | Gobierno, Riesgo y Cumplimiento (GRC) Control Interno TI</h3>
+  <h4>Análisis de datos | Auditoría de sistemas | Gestión de procesos | Seguridad de la información</h4>
 
   <p>
     De la precisión en el mantenimiento aeronáutico, centrales de monitoreo y seguridad corporativa, 
